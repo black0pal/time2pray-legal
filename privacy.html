@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Time2Pray</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#05080F',
+                        surface: '#0D1117',
+                        primary: '#C9A84C',
+                        textMain: '#FFFFFF',
+                        textMuted: '#8B949E'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #05080F; color: #FFFFFF; }
+        .glass-panel { background: rgba(13, 17, 23, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/5">
+        <div class="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+                <img src="assets/icon.png" alt="Time2Pray Logo" class="w-8 h-8 rounded-lg shadow-lg">
+                <span class="text-lg font-bold tracking-wide">Time2<span class="text-primary">Pray</span></span>
+            </a>
+            <div class="flex gap-6 text-sm">
+                <a href="delete-account.html" class="text-textMuted hover:text-primary transition-colors">Account Deletion</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow pt-32 pb-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="glass-panel p-8 md:p-12 rounded-3xl border border-white/5">
+                <h1 class="text-3xl font-bold mb-4">Privacy Policy</h1>
+                <p class="text-textMuted text-sm mb-8">Last Updated: June 2026</p>
+
+                <div class="space-y-8 text-textMuted leading-relaxed">
+                    
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">1. Introduction</h2>
+                        <p>Welcome to Time2Pray. We respect your privacy and are committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you use our mobile application ("App"). Time2Pray is designed to provide you with prayer times, Qibla direction, local mosque discovery, and business directories (Tijarah) without compromising your privacy.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">2. Information We Collect</h2>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li><strong class="text-white">Account Information:</strong> If you choose to create an account, we collect your email address and basic profile information via our secure authentication provider (Supabase).</li>
+                            <li><strong class="text-white">Location Data:</strong> To provide accurate prayer times, Qibla direction, and nearby mosques/businesses, the App requests access to your device's location. Location data is processed on-device and securely transmitted to mapping APIs (like Google Places) strictly for immediate retrieval of local data. We do not track your location history.</li>
+                            <li><strong class="text-white">Usage Data:</strong> We may collect anonymous crash reports and usage statistics to help us improve the app's stability.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">3. How We Use Your Information</h2>
+                        <p>Your information is used solely to provide and improve the App's features:</p>
+                        <ul class="list-disc pl-5 space-y-2 mt-2">
+                            <li>To calculate localized prayer times (Salah).</li>
+                            <li>To point you towards the Qibla using device sensors.</li>
+                            <li>To query local mosques and Islamic businesses near you.</li>
+                            <li>To sync your favorites, tasks, and streaks if you are logged in.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">4. Third-Party Services</h2>
+                        <p>The App utilizes selected third-party services to function correctly:</p>
+                        <ul class="list-disc pl-5 space-y-2 mt-2">
+                            <li><strong class="text-white">Supabase:</strong> For secure database hosting and authentication.</li>
+                            <li><strong class="text-white">Google Places / Maps API:</strong> To retrieve local mosque and business data based on your coordinates.</li>
+                            <li><strong class="text-white">Aladhan / Quran.com APIs:</strong> For retrieving global prayer calculations and Holy Quran text.</li>
+                        </ul>
+                        <p class="mt-2">These services adhere to their own strict privacy policies and we only share the minimum data necessary to fulfill the request.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">5. Data Retention and Deletion</h2>
+                        <p>We keep your personal information only for as long as your account is active. You have the right to request the deletion of your account and all associated data at any time. For instructions on how to do this, please visit our <a href="delete-account.html" class="text-primary hover:underline">Account Deletion page</a>.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">6. Security</h2>
+                        <p>We implement robust security measures, including encryption and secure backend architecture (Supabase Row Level Security), to protect your personal information from unauthorized access, alteration, or disclosure.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">7. Contact Us</h2>
+                        <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+                        <p class="mt-2 text-primary font-medium">timetopraysalah@gmail.com</p>
+                    </section>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/5 py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="text-textMuted text-sm">© 2026 Time2Pray. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
