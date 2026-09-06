@@ -1,146 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Delete your account — Time2Pray</title>
-<meta name="description" content="How to delete your Time2Pray account and everything kept with it, from inside the app or by asking us.">
-<meta name="theme-color" content="#1a6491" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#101423" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion - Time2Pray</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#05080F',
+                        surface: '#0D1117',
+                        primary: '#C9A84C',
+                        danger: '#FF5252',
+                        textMain: '#FFFFFF',
+                        textMuted: '#8B949E'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #05080F; color: #FFFFFF; }
+        .glass-panel { background: rgba(13, 17, 23, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+    </style>
 </head>
-<body>
+<body class="antialiased flex flex-col min-h-screen">
 
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="index.html">
-      <img src="assets/icon.png" alt="">
-      <span>Time2<b>Pray</b></span>
-    </a>
-    <nav class="nav-links">
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="delete-account.html" aria-current="page">Delete account</a>
-      <a href="contact.html">Contact</a>
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/5">
+        <div class="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+                <img src="assets/icon.png" alt="Time2Pray Logo" class="w-8 h-8 rounded-lg shadow-lg">
+                <span class="text-lg font-bold tracking-wide">Time2<span class="text-primary">Pray</span></span>
+            </a>
+            <div class="flex gap-6 text-sm">
+                <a href="privacy.html" class="text-textMuted hover:text-primary transition-colors">Privacy Policy</a>
+            </div>
+        </div>
     </nav>
-  </div>
-</header>
 
-<main>
-  <div class="wrap narrow">
+    <main class="flex-grow pt-32 pb-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="glass-panel p-8 md:p-12 rounded-3xl border border-white/5">
+                <div class="w-16 h-16 rounded-2xl bg-danger/10 flex items-center justify-center mb-6 border border-danger/20">
+                    <svg class="w-8 h-8 text-danger" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                </div>
+                
+                <h1 class="text-3xl font-bold mb-4">Account Deletion</h1>
+                <p class="text-textMuted mb-8">Instructions for deleting your account and data from Time2Pray.</p>
 
-    <div class="page-head">
-      <p class="overline">Your data</p>
-      <h1>Delete your account</h1>
-      <p class="muted">Time2Pray &middot; com.time2pray.app &middot; updated 5 September 2026</p>
-    </div>
+                <div class="space-y-8 text-textMuted leading-relaxed">
+                    
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">Automatic In-App Deletion (Recommended)</h2>
+                        <p>The fastest and easiest way to delete your account and all associated data is directly through the Time2Pray app. Doing so instantly removes your credentials, streak records, and profile from our secure servers.</p>
+                        <div class="bg-surface/50 border border-white/10 rounded-xl p-6 mt-4">
+                            <ol class="list-decimal pl-5 space-y-3">
+                                <li>Open the <strong>Time2Pray</strong> app on your device.</li>
+                                <li>Navigate to the <strong>Settings</strong> tab via the bottom menu (under "More").</li>
+                                <li>Tap on <strong>Account Settings</strong>.</li>
+                                <li>Scroll to the bottom and tap the red <strong>Delete Account</strong> button.</li>
+                                <li>Confirm your choice in the prompt. You will be logged out and your data will be permanently erased.</li>
+                            </ol>
+                        </div>
+                    </section>
 
-    <div class="card">
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">Manual Deletion Request</h2>
+                        <p>If you no longer have access to the app or prefer that we delete your data manually, you can submit a request via email.</p>
+                        <div class="bg-surface/50 border border-white/10 rounded-xl p-6 mt-4">
+                            <p>Send an email to <a href="mailto:timetopraysalah@gmail.com" class="text-primary font-medium hover:underline">timetopraysalah@gmail.com</a> with the subject line <strong>"Account Deletion Request"</strong>.</p>
+                            <p class="mt-2">Please email us from the exact email address associated with your Time2Pray account so we can verify ownership.</p>
+                            <p class="mt-2 text-sm text-textMuted">Please allow up to 7 business days for manual requests to be processed.</p>
+                        </div>
+                    </section>
 
-      <section class="doc">
-        <p class="lede">
-          You can delete your account yourself, from inside the app, in under a minute. It happens
-          straight away and cannot be undone.
-        </p>
-      </section>
+                    <section>
+                        <h2 class="text-xl font-semibold text-white mb-3">What happens when you delete your account?</h2>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Your email address and authentication records are permanently erased from Supabase Auth.</li>
+                            <li>Your saved data, including prayer streaks, favorited mosques, and custom tasks, will be permanently deleted from our database.</li>
+                            <li><strong>Note:</strong> Data deletion is irreversible. If you use the app again in the future, you will start with a fresh profile.</li>
+                        </ul>
+                    </section>
 
-      <section class="doc">
-        <h2>From inside the app</h2>
-        <div class="note">
-          <ol style="margin-bottom:0">
-            <li>Open <strong>Time2Pray</strong> and make sure you are signed in.</li>
-            <li>Tap the <strong>menu</strong> — the three lines at the top left of the screen.</li>
-            <li>Tap <strong>Settings</strong>.</li>
-            <li>Scroll down to the <strong>Account</strong> section.</li>
-            <li>Tap <strong>Delete account</strong>.</li>
-            <li>Confirm twice. The second question is worded differently on purpose — it is the last chance to stop.</li>
-          </ol>
+                </div>
+            </div>
         </div>
-        <p>
-          You will be signed out immediately and your account will be gone. The same option also
-          appears on your profile screen.
-        </p>
-      </section>
+    </main>
 
-      <section class="doc">
-        <h2>If you no longer have the app</h2>
-        <p>
-          Email <a href="mailto:timetopraysalah@gmail.com?subject=Account%20Deletion%20Request">timetopraysalah@gmail.com</a>
-          with the subject <strong>Account Deletion Request</strong>.
-        </p>
-        <div class="note">
-          <p>Please send it <strong>from the email address on the account</strong>, so we can be sure it is yours. If you cannot, tell us another way to verify it and we will ask you for what we need.</p>
-          <p style="margin-bottom:0">We will confirm when it is done, normally within 7 days and always within 30.</p>
+    <footer class="border-t border-white/5 py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="text-textMuted text-sm">© 2026 Time2Pray. All rights reserved.</p>
         </div>
-      </section>
-
-      <section class="doc">
-        <h2>What gets deleted</h2>
-        <ul>
-          <li>Your sign-in credentials and email address.</li>
-          <li>Your profile and display name.</li>
-          <li>Favourite masjids, and saved narrations and du&#703;ā'.</li>
-          <li>Qur'ān bookmarks and reading position.</li>
-          <li>Prayer and fasting streaks, khatam plans, and anything else kept with your account.</li>
-          <li>Friends and any requests between you.</li>
-          <li>Your notification registration, so nothing further is sent to your devices.</li>
-        </ul>
-      </section>
-
-      <section class="doc">
-        <h2>What stays, and why</h2>
-        <div class="note">
-          <p style="margin-bottom:0">
-            If you volunteered prayer or jamā&#703;ah times for a masjid, <strong>those times remain
-            published</strong> — a congregation depends on them, and removing them would take the
-            timetable away from people who had nothing to do with your account. They stop being
-            attributed to you: your name and account are unlinked from them.
-          </p>
-        </div>
-        <p>
-          Beyond that, only two things persist. Ordinary server and security logs, which are
-          overwritten within 30 days, and anything we are required by law to retain.
-        </p>
-      </section>
-
-      <section class="doc">
-        <h2>Things worth knowing first</h2>
-        <ul>
-          <li>Deletion is <strong>immediate and permanent</strong>. There is no grace period and nothing to restore from.</li>
-          <li>Anything held only on your phone — your istikhāra journal, downloaded hadith, your settings — is not touched by this. Delete the app to remove those.</li>
-          <li>You can carry on using Time2Pray signed out. Prayer times, the Qibla, the Qur'ān and the rest all work without an account.</li>
-          <li>Signing up again later creates a fresh, empty account.</li>
-        </ul>
-      </section>
-
-      <section class="doc">
-        <h2>Questions</h2>
-        <p style="margin-bottom:0">
-          <a href="mailto:timetopraysalah@gmail.com">timetopraysalah@gmail.com</a> —
-          we would rather fix whatever is wrong than lose you, if there is something we can put right.
-          See also the <a href="privacy.html">privacy policy</a>.
-        </p>
-      </section>
-
-    </div>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <p>&copy; 2026 Time2Pray</p>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy policy</a>
-      <a href="terms.html">Terms</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</footer>
+    </footer>
 
 </body>
 </html>
