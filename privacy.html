@@ -1,118 +1,229 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Time2Pray</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        background: '#05080F',
-                        surface: '#0D1117',
-                        primary: '#C9A84C',
-                        textMain: '#FFFFFF',
-                        textMuted: '#8B949E'
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #05080F; color: #FFFFFF; }
-        .glass-panel { background: rgba(13, 17, 23, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Time2Pray</title>
+<meta name="description" content="What Time2Pray collects, what it does not, and how to have your data deleted.">
+<meta name="theme-color" content="#1a6491" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101423" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body class="antialiased flex flex-col min-h-screen">
+<body>
 
-    <nav class="fixed w-full z-50 glass-panel border-b border-white/5">
-        <div class="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
-                <img src="assets/icon.png" alt="Time2Pray Logo" class="w-8 h-8 rounded-lg shadow-lg">
-                <span class="text-lg font-bold tracking-wide">Time2<span class="text-primary">Pray</span></span>
-            </a>
-            <div class="flex gap-6 text-sm">
-                <a href="delete-account.html" class="text-textMuted hover:text-primary transition-colors">Account Deletion</a>
-            </div>
-        </div>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/icon.png" alt="">
+      <span>Time2<b>Pray</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="delete-account.html">Delete account</a>
+      <a href="contact.html">Contact</a>
     </nav>
+  </div>
+</header>
 
-    <main class="flex-grow pt-32 pb-20">
-        <div class="max-w-4xl mx-auto px-6">
-            <div class="glass-panel p-8 md:p-12 rounded-3xl border border-white/5">
-                <h1 class="text-3xl font-bold mb-4">Privacy Policy</h1>
-                <p class="text-textMuted text-sm mb-8">Last Updated: June 2026</p>
+<main>
+  <div class="wrap narrow">
 
-                <div class="space-y-8 text-textMuted leading-relaxed">
-                    
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">1. Introduction</h2>
-                        <p>Welcome to Time2Pray. We respect your privacy and are committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you use our mobile application ("App"). Time2Pray is designed to provide you with prayer times, Qibla direction, local mosque discovery, and business directories (Tijarah) without compromising your privacy.</p>
-                    </section>
+    <div class="page-head">
+      <p class="overline">Legal</p>
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated 5 September 2026 &middot; applies to Time2Pray version 5.7.0</p>
+    </div>
 
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">2. Information We Collect</h2>
-                        <ul class="list-disc pl-5 space-y-2">
-                            <li><strong class="text-white">Account Information:</strong> If you choose to create an account, we collect your email address and basic profile information via our secure authentication provider (Supabase).</li>
-                            <li><strong class="text-white">Location Data:</strong> To provide accurate prayer times, Qibla direction, and nearby mosques/businesses, the App requests access to your device's location. Location data is processed on-device and securely transmitted to mapping APIs (like Google Places) strictly for immediate retrieval of local data. We do not track your location history.</li>
-                            <li><strong class="text-white">Usage Data:</strong> We may collect anonymous crash reports and usage statistics to help us improve the app's stability.</li>
-                        </ul>
-                    </section>
+    <div class="card">
 
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">3. How We Use Your Information</h2>
-                        <p>Your information is used solely to provide and improve the App's features:</p>
-                        <ul class="list-disc pl-5 space-y-2 mt-2">
-                            <li>To calculate localized prayer times (Salah).</li>
-                            <li>To point you towards the Qibla using device sensors.</li>
-                            <li>To query local mosques and Islamic businesses near you.</li>
-                            <li>To sync your favorites, tasks, and streaks if you are logged in.</li>
-                        </ul>
-                    </section>
+      <section class="doc">
+        <p class="lede">
+          The short version: Time2Pray shows no advertising, carries no third-party trackers,
+          and sells nothing to anyone. You can use almost all of it without an account at all.
+        </p>
+        <p>
+          This policy explains what the app collects, why, who else sees it, and how to have it
+          deleted. It covers the Time2Pray mobile app on iOS and Android and this website.
+        </p>
+      </section>
 
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">4. Third-Party Services</h2>
-                        <p>The App utilizes selected third-party services to function correctly:</p>
-                        <ul class="list-disc pl-5 space-y-2 mt-2">
-                            <li><strong class="text-white">Supabase:</strong> For secure database hosting and authentication.</li>
-                            <li><strong class="text-white">Google Places / Maps API:</strong> To retrieve local mosque and business data based on your coordinates.</li>
-                            <li><strong class="text-white">Aladhan / Quran.com APIs:</strong> For retrieving global prayer calculations and Holy Quran text.</li>
-                        </ul>
-                        <p class="mt-2">These services adhere to their own strict privacy policies and we only share the minimum data necessary to fulfill the request.</p>
-                    </section>
+      <section class="doc">
+        <h2>1. Using the app without an account</h2>
+        <p>
+          Prayer times, the Qibla, the Qur'ān, hadith, du&#703;ā', the calendar, the tasbīḥ and
+          the day view all work while signed out. Signing in is only needed to sync your saved
+          items across devices, to keep streaks, and to submit or manage a masjid's times.
+        </p>
+      </section>
 
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">5. Data Retention and Deletion</h2>
-                        <p>We keep your personal information only for as long as your account is active. You have the right to request the deletion of your account and all associated data at any time. For instructions on how to do this, please visit our <a href="delete-account.html" class="text-primary hover:underline">Account Deletion page</a>.</p>
-                    </section>
+      <section class="doc">
+        <h2>2. What the app collects</h2>
 
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">6. Security</h2>
-                        <p>We implement robust security measures, including encryption and secure backend architecture (Supabase Row Level Security), to protect your personal information from unauthorized access, alteration, or disclosure.</p>
-                    </section>
+        <h3>Location</h3>
+        <p>
+          With your permission, the app reads your device's location to calculate prayer times,
+          work out the direction of the Ka&#703;bah, and find masjids near you. Your coordinates
+          are used for that calculation and to fetch nearby results.
+          <strong>No location history is kept</strong> — the app stores only your most recent
+          position, on your device, so that times still work when you are offline.
+        </p>
 
-                    <section>
-                        <h2 class="text-xl font-semibold text-white mb-3">7. Contact Us</h2>
-                        <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
-                        <p class="mt-2 text-primary font-medium">timetopraysalah@gmail.com</p>
-                    </section>
+        <h3>Account information</h3>
+        <p>
+          If you create an account: your email address, and a display name if you give one.
+          Authentication is handled by Supabase. We never see or store your password.
+        </p>
 
-                </div>
-            </div>
+        <h3>Things you choose to save</h3>
+        <p>
+          Favourite masjids, saved narrations and du&#703;ā', Qur'ān bookmarks and reading
+          position, khatam plans, fasting and prayer streaks, and any masjid times you submit as
+          a volunteer. These are tied to your account when you are signed in, so they follow you
+          to a new phone.
+        </p>
+
+        <h3>Notifications</h3>
+        <p>
+          If you allow notifications, the app registers a push token with Expo's notification
+          service so reminders can reach your device. Prayer reminders themselves are scheduled
+          on the phone and do not require the network.
+        </p>
+
+        <h3>Device sensors</h3>
+        <p>
+          The compass and the accelerometer are read while the Qibla screen is open, to point the
+          arch and to tell you when the phone is lying flat. These readings never leave your
+          device.
+        </p>
+
+        <h3>Diagnostics</h3>
+        <p>
+          Anonymous crash and error information, so faults can be found and fixed. It is not tied
+          to your identity and is not used to profile you.
+        </p>
+      </section>
+
+      <section class="doc">
+        <h2>3. What the app does not do</h2>
+        <ul>
+          <li>No advertising, and no advertising identifiers.</li>
+          <li>No analytics or marketing trackers.</li>
+          <li>No selling, renting or sharing of personal data with anyone for their own purposes.</li>
+          <li>No location history, no movement profile.</li>
+          <li>No reading of your contacts, photos, messages or call history.</li>
+          <li>No microphone or camera access.</li>
+        </ul>
+      </section>
+
+      <section class="doc">
+        <h2>4. Things kept only on your phone</h2>
+        <p>
+          Some things are deliberately never uploaded. Your istikhāra journal, your appearance
+          preference, your chosen adhan voice and notification settings, and downloaded hadith
+          collections all stay in the app's own storage on your device. Deleting the app removes
+          them.
+        </p>
+      </section>
+
+      <section class="doc">
+        <h2>5. Services the app relies on</h2>
+        <p>Each of these receives only what it needs to answer the request:</p>
+        <ul>
+          <li><strong>Supabase</strong> — accounts, sign-in, and the masjid and profile database.</li>
+          <li><strong>Aladhan</strong> — prayer time calculation. The app also calculates times on the device, so it keeps working offline.</li>
+          <li><strong>Tanzil</strong> — the text of the Qur'ān.</li>
+          <li><strong>OpenFreeMap</strong> — map tiles for the masjid map.</li>
+          <li><strong>Google Maps</strong> — the native map view on some screens, subject to Google's own privacy policy.</li>
+          <li><strong>Expo</strong> — delivery of push notifications and of app updates.</li>
+          <li><strong>Media hosts</strong> — streamed adhan recordings and the muezzin photographs shown when choosing a voice.</li>
+        </ul>
+      </section>
+
+      <section class="doc">
+        <h2>6. Keeping and deleting your data</h2>
+        <p>
+          Your information is kept for as long as your account exists. You can delete your account
+          from inside the app at any time, and doing so is immediate and permanent.
+        </p>
+        <div class="note">
+          <p style="margin-bottom:0">
+            <strong>How to delete everything:</strong> see the
+            <a href="delete-account.html">account deletion page</a> for the steps in the app, and
+            for how to ask us to do it if you no longer have the app installed.
+          </p>
         </div>
-    </main>
+        <p>
+          One thing outlives the account on purpose. If you volunteered prayer times for a masjid,
+          those times stay published for the congregation that relies on them — but they stop being
+          attributed to you.
+        </p>
+      </section>
 
-    <footer class="border-t border-white/5 py-8 mt-auto">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <p class="text-textMuted text-sm">© 2026 Time2Pray. All rights reserved.</p>
-        </div>
-    </footer>
+      <section class="doc">
+        <h2>7. Your rights</h2>
+        <p>
+          Depending on where you live, you may have the right to see a copy of your data, correct
+          it, have it deleted, or object to how it is used. Write to us and we will help; deletion
+          you can also do yourself, immediately, from within the app.
+        </p>
+      </section>
+
+      <section class="doc">
+        <h2>8. Children</h2>
+        <p>
+          Time2Pray is suitable for all ages and is not directed at children in a way that collects
+          their data. We do not knowingly collect personal information from a child under 13. If you
+          believe a child has given us information, write to us and we will remove it.
+        </p>
+      </section>
+
+      <section class="doc">
+        <h2>9. Security</h2>
+        <p>
+          Data is transmitted over encrypted connections and held in a database protected by
+          row-level security, so one account cannot read another's. No system is perfect, and we
+          will tell you promptly if something happens that affects you.
+        </p>
+      </section>
+
+      <section class="doc">
+        <h2>10. Changes</h2>
+        <p>
+          If this policy changes in a way that matters, the date at the top changes with it and the
+          app will say so. Continuing to use Time2Pray after a change means accepting the updated
+          policy.
+        </p>
+      </section>
+
+      <section class="doc">
+        <h2>11. Contact</h2>
+        <p style="margin-bottom:0">
+          Questions about any of this, or about your own data:
+          <a href="mailto:timetopraysalah@gmail.com">timetopraysalah@gmail.com</a>.
+          There is more on the <a href="contact.html">contact page</a>.
+        </p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>&copy; 2026 Time2Pray</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="delete-account.html">Delete account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
 
 </body>
 </html>
